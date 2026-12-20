@@ -1,21 +1,28 @@
-astroai Proprietary License (All Rights Reserved)
+AstroAI Software License — All Rights Reserved
+Copyright (c) 2026 Milkes06st (astro.zetro.sbs). All rights reserved.
 
-Copyright (c) 2026 astroai (Milkes06st) — https://astro.zetro.sbs
+This repository contains proprietary software ("astroai").
 
-1. Запрет модификации и декомпиляции
-   Исходный код приложения astroai является закрытым. Запрещается декомпиляция,
-   обратная разработка (reverse engineering), модификация, переупаковка или удаление
-   цифровой подписи APK-файла без письменного разрешения правообладателя.
+Without the prior written permission of the copyright holder, you may NOT:
+1. Copy, reproduce, distribute, publish, sublicense, sell, or redistribute
+   the source code, compiled binaries, APK files, UI designs, icons, or
+   branding assets ("astroai").
+2. Remove, alter, or obscure any copyright, attribution, or trademark notices.
+3. Rebrand, clone, or republish this application or derivative works without
+   explicit written permission and clear attribution to AstroAI (Milkes06st /
+   https://astro.zetro.sbs).
 
-2. Распространение только с указанием автора
-   Разрешается бесплатно делиться оригинальным неизменённым файлом astroai.apk
-   только при обязательном указании автора (astroai / Milkes06st) и прямой ссылки
-   на официальный источник: https://astro.zetro.sbs или https://github.com/Milkes06st/astroai.
+Permitted use:
+- Downloading and running official release binaries provided by the copyright
+  holder for personal, non-commercial use.
 
-3. Коммерческое использование
-   Запрещается продажа, перепродажа, встраивание в платные продукты или распространение
-   под другим именем без согласия автора.
+Third-party & separately licensed components:
+- Astro Gambit 1 chess engine (`astro_gambit_nnue.cpp` and NNUE weights) is
+  separately licensed under the MIT License
+  (https://huggingface.co/Milkes0/astro-gambit-1).
+- llama-kotlin-android, ML Kit, Jetpack Compose, and other dependencies remain
+  under their respective licenses.
 
-4. Отказ от гарантий
-   Программное обеспечение предоставляется «как есть» (AS IS), без каких-либо
-   явных или подразумеваемых гарантий.
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED. IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM,
+DAMAGES, OR OTHER LIABILITY ARISING FROM THE USE OF THE SOFTWARE.
